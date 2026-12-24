@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex, nofollow">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跟著C爸走步道 官網</title>
+<meta name="description" content="每天早上 6:30 一集，一條台灣各地步道：交通、周邊美食、風景名勝、歷史沿革、難易度與高度變化。主持 C爸與小晴。每集官網最後附下山美食地圖：5-6家評分評論數與Google Map連結。">
+<meta property="og:title" content="跟著C爸走步道">
+<meta property="og:description" content="每天早上 6:30 一集，一條台灣各地步道。主持 C爸與小晴。">
+<meta property="og:image" content="https://ccie11440.github.io/taipei-trails-podcast/cover.png">
+<link rel="icon" id="favicon" href="cover.png">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#f7f3ea;color:#22301f;line-height:1.65}
+.hero{position:relative;display:flex;height:300px;overflow:hidden;background:#1e3d2f}
+.hero-strip{flex:1;background-size:cover;background-position:center;filter:brightness(.75)}
+.hero-logo{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;padding:16px}
+.hero-logo img{width:150px;height:150px;border-radius:50%;border:4px solid #fff;box-shadow:0 6px 24px rgba(0,0,0,.45)}
+.hero-logo h1{margin:12px 0 2px;font-size:32px;text-shadow:0 2px 8px rgba(0,0,0,.6)}
+.hero-logo p{margin:0;text-shadow:0 1px 6px rgba(0,0,0,.7)}
+nav.site-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:16px 12px 2px}
+nav.site-nav a{background:#fff;color:#1e3d2f;border:2px solid #1e3d2f;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:40px}
+nav.site-nav a.active{background:#1e3d2f;color:#fff}
+main{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+.intro,.subscribe{background:#fff;border-radius:16px;padding:18px 20px;margin:18px 0;box-shadow:0 2px 10px rgba(30,61,47,.08)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 10px}
+.ttabs{margin:0 0 10px;align-items:center}.ttabs-label{font-weight:700;color:#1e3d2f}
+.transit{color:#1e6b3a;font-weight:700;font-size:15px;margin:2px 0 8px}
+.tab{border:2px solid #1e3d2f;background:#fff;color:#1e3d2f;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:40px}
+.tab.active{background:#1e3d2f;color:#fff}
+.search{width:100%;padding:12px 16px;border:2px solid #cdbfa5;border-radius:12px;font-size:16px;background:#fff}
+.ep-jump{width:100%;padding:10px 12px;font-size:16px;border:1px solid #b9a888;border-radius:10px;background:#fff;color:#1e3d2f;margin:8px 0}
+.index{list-style:none;padding:6px;margin:12px 0;max-height:300px;overflow-y:auto;border:1px solid #d8cfc0;border-radius:10px;background:#fffdf8;-webkit-overflow-scrolling:touch}
+.index li{display:flex;justify-content:space-between;gap:10px;background:#fff;border-radius:6px;padding:6px 10px;margin:3px 0;font-size:14px;line-height:1.35}
+.index a{color:#1e3d2f;text-decoration:none;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.index span{color:#7a6a4f;white-space:nowrap}
+.card{background:#fff;border-radius:16px;padding:20px;margin:18px 0;box-shadow:0 2px 10px rgba(30,61,47,.08)}
+.card.highlight{outline:3px solid #e07b39}
+.meta{color:#7a6a4f;font-size:14px}
+.card h3{margin:6px 0 8px;font-size:22px}
+.desc{margin:0 0 12px}
+audio{width:100%}
+.plays{color:#7a6a4f;font-size:14px;margin:8px 0 0}
+.views{font-size:15px;color:#1e3d2f;font-weight:700}
+.media-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0;align-items:start}
+.media-col{min-width:0}.media-block h4,.yt-section h4{margin:4px 0 8px}
+.photos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:0}
+.blog-list{display:grid;gap:10px}
+.blog-card{display:flex;gap:10px;align-items:center;text-decoration:none;color:#22301f;background:#f7f3ea;border-radius:12px;padding:8px}
+.blog-thumb{flex:0 0 76px}.blog-thumb img{width:76px;height:56px;object-fit:cover;border-radius:8px;display:block}
+.blog-icon{display:flex;align-items:center;justify-content:center;height:56px;font-size:26px;background:#f1ead9;border-radius:8px}
+.blog-title{display:block;font-weight:600;font-size:14px;line-height:1.4}.blog-meta{display:block;color:#7a6a4f;font-size:13px}
+.spotify-row{margin:10px 0 0}.spotify-note{color:#7a6a4f;font-size:13px}
+a.btn-spotify{background:#1db954;color:#fff}
+figure{margin:0}figure img{width:100%;height:130px;object-fit:cover;border-radius:12px;display:block}
+figcaption{font-size:13px;color:#5c5344;margin-top:4px}
+.hb-section{margin-top:14px;background:#f1ead9;border-radius:12px;padding:12px 16px}.hb-section h4{margin:4px 0 8px}.hb-section ul{margin:6px 0;padding-left:20px}.hb-section a{color:#1e6b3a;font-weight:600}
+.yt-section{margin-top:14px}.yt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.yt{display:block;text-decoration:none;color:#22301f}
+.yt-thumb{position:relative;display:block}.yt-thumb img{width:100%;height:100px;object-fit:cover;border-radius:12px;display:block}
+.yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;text-shadow:0 2px 8px rgba(0,0,0,.7)}
+.yt-body{display:block;margin-top:6px}.yt-title{display:block;font-weight:600;font-size:15px;line-height:1.45}
+.yt-meta{display:block;color:#7a6a4f;font-size:13px;margin-top:2px}
+.fm-section{margin-top:14px;background:#fdf6ec;border-radius:12px;padding:12px 16px}.fm-section h4{margin:4px 0 8px}.fm-map{width:100%;height:260px;border:0;border-radius:12px}.fm-list{list-style:none;padding:0;margin:10px 0;display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}.fm-list li{display:flex;gap:10px;margin:10px 0}.fm-num{flex:0 0 24px;height:24px;border-radius:50%;background:#d96c1e;color:#fff;text-align:center;font-weight:700;line-height:24px}.fm-list a{color:#1e6b3a;font-weight:700;text-decoration:none}.fm-rating{margin-left:8px;color:#b3401e;font-size:14px}.fm-list p{margin:2px 0;color:#5c5344;font-size:14px}.fm-note{color:#7a6a4f;font-size:13px}
+.trail-map{margin-top:14px;background:#eef4ea;border-radius:12px;padding:12px 16px;text-align:center}.trail-map h4{margin:4px 0 8px;text-align:left}.trail-map img{max-width:100%;max-height:520px;width:auto;border-radius:12px;display:block;margin:0 auto}.trail-map-cap{color:#5c5344;font-size:13px;margin:8px 0}.trail-map-cap a{color:#1e6b3a;font-weight:600}
+.transcript{margin-top:12px;border-top:1px dashed #cdbfa5;padding-top:10px}
+.transcript summary{cursor:pointer;font-weight:700;color:#1e3d2f}
+.tline{margin:8px 0}
+.speaker{display:inline-block;font-weight:700;margin-right:8px}
+.sp-c{color:#1e6b3a}.sp-x{color:#d96c1e}.sp-g{color:#6b4fa1}
+.feedbox{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.feedbox code{flex:1;min-width:240px;background:#f1ead9;border-radius:10px;padding:10px 12px;word-break:break-all}
+button.copy,a.btn{background:#1e3d2f;color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:42px}
+.warn{color:#b3401e;font-weight:700}
+footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
+@media(max-width:760px){.media-grid{grid-template-columns:1fr}.fm-list{grid-template-columns:1fr}}
+@media(max-width:640px){.hero{height:240px}.hero-strip:nth-child(n+6){display:none}.hero-logo img{width:116px;height:116px}.hero-logo h1{font-size:26px}}
+</style>
+<link rel="stylesheet" href="assets/seasonal/christmas-2026.css">
+</head>
+<body class="xmas-theme xmas-home">
+<header class="hero"><div class="hero-strip" style="background-image:url('https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2019/04/img_4529.jpg?w=676&amp;ssl=1')"></div>
+<div class="hero-strip" style="background-image:url('https://i0.wp.com/taiwantrailsandtales.com/wp-content/uploads/2024/01/img_7221.jpg?resize=676%2C507&amp;ssl=1')"></div>
+<div class="hero-strip" style="background-image:url('https://img.jfsblog.com/2019/02/20220425043406_95.jpg')"></div>
+<div class="hero-strip" style="background-image:url('https://www.taipeitourism.org/wp-content/uploads/2026/11/jinmianshan-trail-forest-steps.jpg')"></div>
+<div class="hero-strip" style="background-image:url('https://cdntwrunning.biji.co/800_c6684392a63a1917b79f59e5f412ef81.jpg')"></div>
+<div class="hero-strip" style="background-image:url('https://assets.hikingbook.net/posts/aairi0emdhkucq1wnvby4q/01a22c49-4872-7b44-be56-55061c512133.jfif')"></div>
+<div class="hero-logo"><img id="hero-logo-img" src="https://ccie11440.github.io/taipei-trails-podcast/cover.png" alt="跟著C爸走步道 logo"><h1 id="hero-title">跟著C爸走步道</h1><p id="hero-subtitle">每天早上 6:30 一集 · 主持 C爸 × 小晴</p></div>
+</header>
+<div class="xmas-banner">
+<div style="font-size:52px;line-height:1">🎄</div>
+<div style="font-size:22px;font-weight:700;margin-top:6px">C爸祝大家聖誕節快樂</div>
+<div style="font-size:16px;margin-top:4px;opacity:.95">我們出遊去，公休一週</div>
+</div>
+<nav class="site-nav">
+<a class="active" id="nav-podcast" href="./">🎧 Podcast 集數</a>
+<a id="nav-reels" href="reels.html">🎬 登山知識 Reel</a>
+<a id="nav-invite" href="invite.html">🤝 邀請碼互助</a>
+<a id="nav-fb" href="https://www.facebook.com/bayc7475" target="_blank" rel="noopener">📘 FB 粉專</a>
+<a id="nav-spotify" class="spotify-show-link" href="https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh" target="_blank" rel="noopener">🎵 Spotify</a>
+</nav>
+<main>
+<div class="tabs lang-toggle"><button class="tab active" data-lang="zh">🇹🇼 中文</button><button class="tab" data-lang="en">🌐 English</button></div>
+<div id="zh-section">
+<article class="card summary xmas-latest" id="ep16" data-county="台北市" data-transit="mrt" data-search="16 [EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走 台北市 內湖區 北捷沿線 大湖公園站">
+  <div class="meta">🎙️ 2026-12-22 · ⏱️ 10 分 50 秒 📍台北市內湖區</div>
+  <h3>[EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走</h3>
+  <p class="transit">🚇 北捷・大湖公園站</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep16-v2-intro.mp3" data-ep="16"></audio>
+  <p class="desc">跟著C爸走步道第十六集：台北內湖鯉魚山與圓覺寺步道環狀連走，大湖公園站出發、大溝溪、圓覺瀑布、五百多級石階與小人國泥塑。笑聲由 ElevenLabs 生成 / Laughter generated with ElevenLabs</p>
+  
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4BirB6BTXqWZsGlw3kLDt3" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="16">—</span> 次</p>
+  <p><a class="btn" href="ep16.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+
+<section class="intro">
+<p>每天早上 6:30 一集，一條台灣各地步道：交通與登山口怎麼選、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴，偶爾邀請特別來賓一起聊。每集官網最後附下山美食地圖：5-6家評分評論數與Google Map連結。另有<a href="reels.html">🎬 登山知識 Reel 專頁</a>：每日一支產品比較、價格 CP 值與通路比較，可搜尋。本節目主持聲音為 AI 生成。</p>
+</section>
+<h2>🗂️ 集數索引</h2>
+<div class="tabs"><button class="tab active" data-filter="">📚 全部集數</button><button class="tab" data-filter="台北市">📍 台北市 · 7 集</button><button class="tab" data-filter="基隆市">📍 基隆市 · 1 集</button><button class="tab" data-filter="新北市">📍 新北市 · 3 集</button><button class="tab" data-filter="苗栗縣">📍 苗栗縣 · 1 集</button><button class="tab" data-filter="宜蘭縣">📍 宜蘭縣 · 1 集</button><button class="tab" data-filter="新竹縣">📍 新竹縣 · 1 集</button><button class="tab" data-filter="台中市">📍 台中市 · 1 集</button><button class="tab" data-filter="桃園市">📍 桃園市 · 1 集</button></div>
+<div class="tabs ttabs"><span class="ttabs-label">🚉 交通：</span><button class="tab" data-transit="mrt">🚇 北捷沿線 · 8 集</button><button class="tab" data-transit="tra">🚆 台鐵沿線 · 5 集</button><button class="tab" data-transit="tmrt">🚇 中捷沿線 · 1 集</button></div>
+<input class="search" id="search" type="search" placeholder="🔍 快速索引：打步道名、縣市、行政區或集數">
+<select class="ep-jump" aria-label="快速跳到某一集"><option value="">⬇️ 下拉選一集，直接跳過去</option><option value="ep16.html">[EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走</option>
+<option value="ep15.html">[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全</option>
+<option value="ep14.html">[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</option>
+<option value="ep13.html">[EP13] 台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地</option>
+<option value="ep12.html">[EP12] 苗栗三義火炎山：台版大峽谷與崖壁退縮警示</option>
+<option value="ep11.html">[EP11] 平溪孝子山三峰：鋼梯上的小黃山與情侶的約定</option>
+<option value="ep10.html">[EP10] 三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略</option>
+<option value="ep9.html">[EP9] 台北文山指南宮千階：竹柏參道一千兩百階上仙公廟</option>
+<option value="ep8.html">[EP8] 宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜</option>
+<option value="ep7.html">[EP7] 仙跡岩步道：景美牌樓上山，眺遠亭看101</option>
+<option value="ep6.html">[EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡</option>
+<option value="ep5.html">[EP5] 大坑九號步道：邊爬邊逛的台中市集山</option>
+<option value="ep4.html">[EP4] 東眼山步道：柳杉林裡的小百岳</option>
+<option value="ep3.html">[EP3] 虎山親山步道：一零一一路陪你上山</option>
+<option value="ep2.html">[EP2] 軍艦岩親山步道：北投山頂的白色艦艇</option>
+<option value="ep1.html">[EP1] 劍潭山親山步道：捷運站旁的小百岳</option></select>
+<ul class="index" id="index"><li data-county="台北市" data-transit="mrt" data-search="16 [EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走 台北市 內湖區 北捷沿線 大湖公園站"><a href="ep16.html">[EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走</a><span>台北市內湖區</span></li>
+<li data-county="基隆市" data-transit="tra" data-search="15 [EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全 基隆市 仁愛區 台鐵沿線 三坑站"><a href="ep15.html">[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全</a><span>基隆市仁愛區</span></li>
+<li data-county="新北市" data-transit="mrt" data-search="14 [EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾 新北市 新店區 北捷沿線 新店站"><a href="ep14.html">[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</a><span>新北市新店區</span></li>
+<li data-county="台北市" data-transit="mrt" data-search="13 [EP13] 台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地 台北市 內湖區 北捷沿線 西湖站"><a href="ep13.html">[EP13] 台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地</a><span>台北市內湖區</span></li>
+<li data-county="苗栗縣" data-transit="tra" data-search="12 [EP12] 苗栗三義火炎山：台版大峽谷與崖壁退縮警示 苗栗縣 三義鄉 台鐵沿線 三義站"><a href="ep12.html">[EP12] 苗栗三義火炎山：台版大峽谷與崖壁退縮警示</a><span>苗栗縣三義鄉</span></li>
+<li data-county="新北市" data-transit="tra" data-search="11 [EP11] 平溪孝子山三峰：鋼梯上的小黃山與情侶的約定 新北市 平溪區 台鐵沿線 瑞芳站"><a href="ep11.html">[EP11] 平溪孝子山三峰：鋼梯上的小黃山與情侶的約定</a><span>新北市平溪區</span></li>
+<li data-county="新北市" data-transit="" data-search="10 [EP10] 三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略 新北市 三峽區 "><a href="ep10.html">[EP10] 三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略</a><span>新北市三峽區</span></li>
+<li data-county="台北市" data-transit="mrt" data-search="9 [EP9] 台北文山指南宮千階：竹柏參道一千兩百階上仙公廟 台北市 文山區 北捷沿線 動物園站"><a href="ep9.html">[EP9] 台北文山指南宮千階：竹柏參道一千兩百階上仙公廟</a><span>台北市文山區</span></li>
+<li data-county="宜蘭縣" data-transit="tra" data-search="8 [EP8] 宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜 宜蘭縣 礁溪鄉 台鐵沿線 礁溪站"><a href="ep8.html">[EP8] 宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜</a><span>宜蘭縣礁溪鄉</span></li>
+<li data-county="台北市" data-transit="mrt" data-search="7 [EP7] 仙跡岩步道：景美牌樓上山，眺遠亭看101 台北市 文山區 北捷沿線 景美站"><a href="ep7.html">[EP7] 仙跡岩步道：景美牌樓上山，眺遠亭看101</a><span>台北市文山區</span></li>
+<li data-county="新竹縣" data-transit="" data-search="6 [EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡 新竹縣 芎林鄉 "><a href="ep6.html">[EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡</a><span>新竹縣芎林鄉</span></li>
+<li data-county="台中市" data-transit="tra,tmrt" data-search="5 [EP5] 大坑九號步道：邊爬邊逛的台中市集山 台中市 北屯區 台鐵沿線 松竹站 中捷沿線 松竹站"><a href="ep5.html">[EP5] 大坑九號步道：邊爬邊逛的台中市集山</a><span>台中市北屯區</span></li>
+<li data-county="桃園市" data-transit="" data-search="4 [EP4] 東眼山步道：柳杉林裡的小百岳 桃園市 復興區 "><a href="ep4.html">[EP4] 東眼山步道：柳杉林裡的小百岳</a><span>桃園市復興區</span></li>
+<li data-county="台北市" data-transit="mrt" data-search="3 [EP3] 虎山親山步道：一零一一路陪你上山 台北市 信義區 北捷沿線 後山埤站"><a href="ep3.html">[EP3] 虎山親山步道：一零一一路陪你上山</a><span>台北市信義區</span></li>
+<li data-county="台北市" data-transit="mrt" data-search="2 [EP2] 軍艦岩親山步道：北投山頂的白色艦艇 台北市 北投區 北捷沿線 唭哩岸站"><a href="ep2.html">[EP2] 軍艦岩親山步道：北投山頂的白色艦艇</a><span>台北市北投區</span></li>
+<li data-county="台北市" data-transit="mrt" data-search="1 [EP1] 劍潭山親山步道：捷運站旁的小百岳 台北市 士林區 北捷沿線 劍潭站"><a href="ep1.html">[EP1] 劍潭山親山步道：捷運站旁的小百岳</a><span>台北市士林區</span></li></ul>
+<section id="episodes">
+<article class="card summary" id="ep15" data-county="基隆市" data-transit="tra" data-search="15 [EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全 基隆市 仁愛區 台鐵沿線 三坑站">
+  <div class="meta">🎙️ 2026-12-21 · ⏱️ 13 分 01 秒 📍基隆市仁愛區</div>
+  <h3>[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全</h3>
+  <p class="transit">🚆 台鐵・三坑站</p>
+  <p class="desc"></p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep15-intro.mp3" data-ep="15"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/5VQsvkZ2oVdPXuu0IxJmYf" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="15">—</span> 次</p>
+  <p><a class="btn" href="ep15.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep14" data-county="新北市" data-transit="mrt" data-search="14 [EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾 新北市 新店區 北捷沿線 新店站">
+  <div class="meta">🎙️ 2026-12-20 · ⏱️ 12 分 12 秒 📍新北市新店區</div>
+  <h3>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</h3>
+  <p class="transit">🚇 北捷・新店站</p>
+  <p class="desc"></p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-intro.mp3" data-ep="14"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh" target="_blank" rel="noopener">🎵 在 Spotify 收聽（節目頁）</a> <span class="spotify-note">逐集連結待 Spotify 抓取後補上，先連節目頁。</span></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="14">—</span> 次</p>
+  <p><a class="btn" href="ep14.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep13" data-county="台北市" data-transit="mrt" data-search="13 [EP13] 台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地 台北市 內湖區 北捷沿線 西湖站">
+  <div class="meta">🎙️ 2026-12-19 · ⏱️ 11 分 22 秒 📍台北市內湖區</div>
+  <h3>[EP13] 台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地</h3>
+  <p class="transit">🚇 北捷・西湖站</p>
+  <p class="desc">C爸與小晴走台北內湖金面山親山步道：捷運西湖站步行可達，環山路一段136巷登山口右上大岩壁拉繩攀爬、論劍亭、剪刀石258公尺三百六十度展望，清代採石場市定古蹟，下山西湖站與737巷六家美食（2026-12-19查證評分），拉繩攀岩段三點不動一點動小常識，Millet品牌閒聊。節目聲音由AI生成，笑聲由ElevenLabs生成。每天早上6:30一集，歡迎分享！</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep13-v2-intro.mp3" data-ep="13"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/2AoE5SIFduk26dXrznwQV3" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="13">—</span> 次</p>
+  <p><a class="btn" href="ep13.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep12" data-county="苗栗縣" data-transit="tra" data-search="12 [EP12] 苗栗三義火炎山：台版大峽谷與崖壁退縮警示 苗栗縣 三義鄉 台鐵沿線 三義站">
+  <div class="meta">🎙️ 2026-12-18 · ⏱️ 12 分 12 秒 📍苗栗縣三義鄉</div>
+  <h3>[EP12] 苗栗三義火炎山：台版大峽谷與崖壁退縮警示</h3>
+  <p class="transit">🚆 台鐵・三義站</p>
+  <p class="desc">跟著C爸走步道第十二集：苗栗三義火炎山（小百岳#035）O型環狀6.4公里、三角點602公尺。林保署2026-12-03公布崖壁每年退縮最高2.6公尺、現場綠黃紅風險標桿；交通（台鐵三義站轉計程車、5818/839公車末班）、自然保留區申請界線、三義與勝興下山美食6家、健行筆記路線頁387。笑聲由 ElevenLabs 生成 / Laughter generated with ElevenLabs</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep12-intro.mp3" data-ep="12"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/6MqqrqJnqB2h0lkj3NjSoO" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="12">—</span> 次</p>
+  <p><a class="btn" href="ep12.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep11" data-county="新北市" data-transit="tra" data-search="11 [EP11] 平溪孝子山三峰：鋼梯上的小黃山與情侶的約定 新北市 平溪區 台鐵沿線 瑞芳站">
+  <div class="meta">🎙️ 2026-12-17 · ⏱️ 11 分 29 秒 📍新北市平溪區</div>
+  <h3>[EP11] 平溪孝子山三峰：鋼梯上的小黃山與情侶的約定</h3>
+  <p class="transit">🚆 台鐵・瑞芳站</p>
+  <p class="desc">跟著C爸走步道第十一集：新北平溪孝子山、慈母峰、普陀山三峰連走。靜安路二段登山口封閉改道、鋼梯登頂、平溪線與795公車末班車、平溪老街美食5家、虎頭蜂避蜂小常識。本集特別來賓子翔與庭妤為虛構角色，聲音由AI生成。笑聲由 ElevenLabs 生成。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep11-intro.mp3" data-ep="11"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/3cG2u4WYAX0QrnZhsSbVWL" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="11">—</span> 次</p>
+  <p><a class="btn" href="ep11.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep10" data-county="新北市" data-transit="" data-search="10 [EP10] 三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略 新北市 三峽區 ">
+  <div class="meta">🎙️ 2026-12-16 · ⏱️ 14 分 24 秒 📍新北市三峽區</div>
+  <h3>[EP10] 三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略</h3>
+  
+  <p class="desc">C爸與小晴走新北三峽大板根付費森林步道：一環30分鐘親子、二環60到90分鐘、三環90到120分鐘挑戰，門票全票250元、學生軍警200元、優待150元，森林08:00到17:00。一日遊套票逍遙遊平日550元假日650元含露天SPA，椰林遊與精緻遊價格、住大板根森林溫泉酒店兩天一夜行程與房價、溫泉公車假日末班車與807插角大板根站班次、三峽老街美食六家，附帶比較東眼山與滿月圓怎麼選怎麼串。價格時刻2026-12-16查證，以官網為準。節目聲音由AI生成，笑聲由ElevenLabs生成。每天早上6:30一集，歡迎分享！</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep10-intro.mp3" data-ep="10"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/7kn47AkNSJEU29K1snPOWY" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="10">—</span> 次</p>
+  <p><a class="btn" href="ep10.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep9" data-county="台北市" data-transit="mrt" data-search="9 [EP9] 台北文山指南宮千階：竹柏參道一千兩百階上仙公廟 台北市 文山區 北捷沿線 動物園站">
+  <div class="meta">🎙️ 2026-12-15 · ⏱️ 11 分 46 秒 📍台北市文山區</div>
+  <h3>[EP9] 台北文山指南宮千階：竹柏參道一千兩百階上仙公廟</h3>
+  <p class="transit">🚇 北捷・動物園站</p>
+  <p class="desc">C爸與小晴走台北文山指南宮千階親山步道（竹柏參道）：約一千兩百階、約一公里、爬升約兩百公尺，指南路三段33巷牌樓起登，A進B出搭貓空纜車下山。交通講清政大公車、530與棕5末班車、貓纜營運與保養停駛；現況提醒凌霄寶殿2026年8月火災管制中，純陽寶殿與大雄寶殿仍可參拜、循和諧之道改道。1890年創建、主祀孚佑帝君呂洞賓、三教合流五大殿，健行筆記路線頁連結與政大木柵美食六家（評分評論數達門檻）在官網。官網 https://ccie11440.github.io/taipei-trails-podcast/ 節目聲音由AI生成，笑聲由ElevenLabs生成。每天早上6:30一集，歡迎分享！</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep09-intro.mp3" data-ep="9"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/0Z632tLEOVEC8FLSZMaEGe" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="9">—</span> 次</p>
+  <p><a class="btn" href="ep9.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep8" data-county="宜蘭縣" data-transit="tra" data-search="8 [EP8] 宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜 宜蘭縣 礁溪鄉 台鐵沿線 礁溪站">
+  <div class="meta">🎙️ 2026-12-14 · ⏱️ 11 分 55 秒 📍宜蘭縣礁溪鄉</div>
+  <h3>[EP8] 宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜</h3>
+  <p class="transit">🚆 台鐵・礁溪站</p>
+  <p class="desc">C爸與小晴爬宜蘭礁溪抹茶山（聖母登山步道）：五峰旗停車場單程5.6公里、來回約11.2公里5到7小時，通天橋後1.6公里陡上，三角崙山小百岳第83號；台鐵礁溪站轉台灣好行綠11A、末班車與計程車備案，巴瑞士修士與1980年聖母顯靈傳說，礁溪美食柯氏蔥油餅、白水豆花、拾松、櫻桃谷、奕順軒，壓力褲小常識。節目聲音由AI生成，笑聲由ElevenLabs生成。官網 https://ccie11440.github.io/taipei-trails-podcast/</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep08-intro.mp3" data-ep="8"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/0vjMX9yWfkfdgoYQGVNKSt" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="8">—</span> 次</p>
+  <p><a class="btn" href="ep8.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep7" data-county="台北市" data-transit="mrt" data-search="7 [EP7] 仙跡岩步道：景美牌樓上山，眺遠亭看101 台北市 文山區 北捷沿線 景美站">
+  <div class="meta">🎙️ 2026-12-14 · ⏱️ 10 分 11 秒 📍台北市文山區</div>
+  <h3>[EP7] 仙跡岩步道：景美牌樓上山，眺遠亭看101</h3>
+  <p class="transit">🚇 北捷・景美站</p>
+  <p class="desc">C爸、小晴與真人特別來賓阿華走台北文山景美仙跡岩：每月約一次的在地經驗、早上跟老公約一個半小時、兩次上山看101跨年煙火、景興路牌樓、仙跡岩廟、眺遠亭、油桐花平台、隨性走法、下山景後街無名早餐與景美美食、Gaia GPS離線地圖、襪子小常識。跟著C爸走步道，每天早上6:30一集，歡迎分享！官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep07-intro.mp3" data-ep="7"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/32yNclnK5nYmmiwLQjT1Lh" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="7">—</span> 次</p>
+  <p><a class="btn" href="ep7.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep6" data-county="新竹縣" data-transit="" data-search="6 [EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡 新竹縣 芎林鄉 ">
+  <div class="meta">🎙️ 2026-12-13 · ⏱️ 9 分 28 秒 📍新竹縣芎林鄉</div>
+  <h3>[EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡</h3>
+  
+  <p class="desc">C爸、小晴與真人特別來賓小雯走新竹芎林飛鳳山：每週爬的在地經驗、1800上2800下、觀日亭看台北101、900公尺新修繕觀景平台、假日限定咖啡與季節芒果青金棗、水塔旁隱藏版三角點、無公車直達交通、下山美食與官網美食地圖。跟著C爸走步道，每天早上6:30一集，歡迎分享！官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06-intro.mp3" data-ep="6"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/0yKHbjJe4lP7UAtPckZs0d" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="6">—</span> 次</p>
+  <p><a class="btn" href="ep6.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep5" data-county="台中市" data-transit="tra,tmrt" data-search="5 [EP5] 大坑九號步道：邊爬邊逛的台中市集山 台中市 北屯區 台鐵沿線 松竹站 中捷沿線 松竹站">
+  <div class="meta">🎙️ 2026-12-13 · ⏱️ 9 分 37 秒 📍台中市北屯區</div>
+  <h3>[EP5] 大坑九號步道：邊爬邊逛的台中市集山</h3>
+  <p class="transit">🚆 台鐵・松竹站　🚇 中捷・松竹站</p>
+  <p class="desc">C爸、小晴與真人特別來賓小蓮走台中北屯大坑九號：小蓮爬過二十多次，最喜歡九號市集可逛可買、坡度平緩全家人一起走，沿途木造觀景台與寧靜海觀音亭，早餐不要吃太飽，下山老芋仔芋圓配大坑口店口虱目魚丸伯、豬頭三炸粿蚵嗲，交通與Uber評估，登山鞋小常識。笑聲由ElevenLabs生成。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep05-intro.mp3" data-ep="5"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/3AiCHwGpydX7fD7VSbanKm" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="5">—</span> 次</p>
+  <p><a class="btn" href="ep5.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep4" data-county="桃園市" data-transit="" data-search="4 [EP4] 東眼山步道：柳杉林裡的小百岳 桃園市 復興區 ">
+  <div class="meta">🎙️ 2026-12-13 · ⏱️ 13 分 05 秒 📍桃園市復興區</div>
+  <h3>[EP4] 東眼山步道：柳杉林裡的小百岳</h3>
+  
+  <p class="desc">C爸、小晴與特別來賓阿慧走桃園復興東眼山：多個登山口怎麼選、柳杉林與化石歷史、東滿步道提醒、下山角板山與大溪美食，登山小常識講登山杖怎麼使用。笑聲由 ElevenLabs 生成。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep04-intro.mp3" data-ep="4"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/2csMHsTT8zmZ5MeQhMeyPB" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="4">—</span> 次</p>
+  <p><a class="btn" href="ep4.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep3" data-county="台北市" data-transit="mrt" data-search="3 [EP3] 虎山親山步道：一零一一路陪你上山 台北市 信義區 北捷沿線 後山埤站">
+  <div class="meta">🎙️ 2026-12-11 · ⏱️ 9 分 50 秒 📍台北市信義區</div>
+  <h3>[EP3] 虎山親山步道：一零一一路陪你上山</h3>
+  <p class="transit">🚇 北捷・後山埤站</p>
+  <p class="desc">C爸與小晴走信義虎山：慈惠堂與奉天宮多個登山口怎麼選、虎山環之徑甲進乙出、四獸山歷史與虎山溪生態，下山到永春市場虎林街吃炸雞、麻油腰花與豆花，附登山笑話、品牌閒聊與洋蔥式穿衣小常識。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep03-intro.mp3" data-ep="3"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4a951TX2MdyQmrtZlJGlFr" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="3">—</span> 次</p>
+  <p><a class="btn" href="ep3.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep2" data-county="台北市" data-transit="mrt" data-search="2 [EP2] 軍艦岩親山步道：北投山頂的白色艦艇 台北市 北投區 北捷沿線 唭哩岸站">
+  <div class="meta">🎙️ 2026-12-11 · ⏱️ 10 分 11 秒 📍台北市北投區</div>
+  <h3>[EP2] 軍艦岩親山步道：北投山頂的白色艦艇</h3>
+  <p class="transit">🚇 北捷・唭哩岸站</p>
+  <p class="desc">C爸與小晴帶你走北投軍艦岩親山步道：多個登山口怎麼選、甲進乙出走法、山頂三百六十度景觀、烏尖連峰歷史，下山再吃石牌商城夜市鍋貼與燒麻糬，還有登山笑話和選購背包小常識。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep02-intro.mp3" data-ep="2"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/5yjItygPHzTWziN90mQ59I" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="2">—</span> 次</p>
+  <p><a class="btn" href="ep2.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article>
+<article class="card summary" id="ep1" data-county="台北市" data-transit="mrt" data-search="1 [EP1] 劍潭山親山步道：捷運站旁的小百岳 台北市 士林區 北捷沿線 劍潭站">
+  <div class="meta">🎙️ 2026-12-10 · ⏱️ 9 分 39 秒 📍台北市士林區</div>
+  <h3>[EP1] 劍潭山親山步道：捷運站旁的小百岳</h3>
+  <p class="transit">🚇 北捷・劍潭站</p>
+  <p class="desc">C爸與小晴走士林劍潭山：多個登山口怎麼選、老地方觀機平台、劍潭傳說與歷史，下山再吃士林夜市，附登山笑話與半日郊山裝備飲水小常識。</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep01-intro.mp3" data-ep="1"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4l9Md0T24SEly0FKMON9gG" target="_blank" rel="noopener">🎵 在 Spotify 聽這一集</a></p>
+  <p class="plays">🎧 官網收聽次數：<span class="play-count" data-ep="1">—</span> 次</p>
+  <p><a class="btn" href="ep1.html">📖 看這一集完整內容（逐字稿・照片・美食地圖・導覽圖）</a></p>
+</article></section>
+<section class="subscribe">
+<h2>🔔 訂閱收聽</h2>
+<p><a class="btn btn-spotify spotify-show-link" href="https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh" target="_blank" rel="noopener">🎵 在 Spotify 收聽</a></p>
+<p>RSS 訂閱連結（Apple Podcasts／Pocket Casts 等）：</p>
+<div class="feedbox"><code id="feedurl">https://ccie11440.github.io/taipei-trails-podcast/feed.xml</code><button class="copy" id="copybtn">📋 一鍵複製</button></div>
+<p class="warn">⚠️ 不要直接點開訂閱連結，會看到空白頁。請先複製，再貼到 Podcast App 訂閱。</p>
+<p>Apple Podcasts：資料庫 → 右上 ⋯ → 透過網址追蹤節目 → 貼上連結。<br>
+Pocket Casts：搜尋欄直接貼上連結 → 追蹤。</p>
+</section>
+<section class="subscribe">
+<h2>🤖 快來試試專屬個人 AI 助理 Muse！</h2>
+<p><a href="https://muse.ai/join" target="_blank" rel="noopener"><img src="https://ccie11440.github.io/taipei-trails-podcast/images/muse-invite-card.jpg" alt="Muse 吉祥物邀請卡：邀請碼 ZEY607" style="max-width:360px;width:100%;border-radius:16px"></a></p>
+<p>只要在加入後的 48 小時內至 Muse App「設定」中兌換邀請碼，我們雙方都能各自獲得 10 億枚 Muse 代幣。</p>
+<p>邀請碼：</p>
+<div class="feedbox"><code id="invitecode">ZEY607</code><button class="copy" id="copyinvite">📋 一鍵複製</button></div>
+<p><a class="btn btn-spotify" href="https://muse.ai/join" target="_blank" rel="noopener">👉 點此加入 Muse</a></p>
+<script>document.getElementById("copyinvite").onclick=function(){navigator.clipboard.writeText("ZEY607");this.textContent="✅ 已複製";};</script>
+</section>
+<section class="subscribe">
+<h2>🤝 合作邀約</h2>
+<p>• 「跟著C爸走步道」每天介紹一條台灣步道<br>
+• 合作類型：登山裝備、戶外通路、住宿餐飲、登山 App<br>
+• 合作方式：Podcast 口播、Reel 介紹、專集製作<br>
+• 聯絡：請私訊<a href="https://www.facebook.com/bayc7475" target="_blank" rel="noopener">粉專</a><br>
+• 內容皆標示合作，不冒充實測</p>
+</section>
+</div>
+<section id="en-section" hidden>
+<article class="card summary xmas-latest" id="ep16-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-22 · ⏱️ 11 min 48 sec </div>
+  <h3>[EP16] Liyu Mountain and Yuanjue Temple Trails, Neihu, Taipei: A Two-Trail Loop Right by the MRT</h3>
+  <p class="transit">🚇 Taipei MRT · Dahu Park Station</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep16-en.mp3" data-ep="16"></audio>
+  <p class="desc">Papa C and Sunny loop Liyu Mountain (223 m) and Yuanjue Temple trails in Neihu, Taipei: MRT Dahu Park Station Exit 1, Dagou Creek flood-control park, Yuanjue Waterfall, 500+ stone steps to Yuanjue Temple, and the miniature clay landmark world built by Mr Liu over 15 years. Four food stops near Dahu Park and Bishanyan with ratings checked 2026-12-21, a creek-safety tip and an Osprey brand chat. Safety: no closure notice found on 2026-12-21; Dagou Creek is a flood detention space — stay out of the creek after heavy rain, and re-check official notices before going. Note: this episode uses the original TTS audio without added laughter mixing. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</p>
+  
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/321yKGrxSepgvpd7tG2Wc9" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep16-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+
+<section class="intro"><p><strong>Taiwan Trails with Papa C</strong> — one Taiwan trail every morning at 6:30 Taiwan time: how to get there, which trailhead to choose, post-hike food, scenery, history, difficulty, distance and elevation. Hosted by Papa C and Sunny, with occasional guests. Each episode ends on the website with a post-hike food map: 5-6 places with ratings, review counts and Google Maps links. Host voices are AI-generated.</p></section>
+<h2>🎧 Episodes</h2>
+<select class="ep-jump" aria-label="Jump to an episode"><option value="">⬇️ Pick an episode to jump to</option><option value="ep16-en.html">[EP16] Liyu Mountain and Yuanjue Temple Trails, Neihu, Taipei: A Two-Trail Loop Right by the MRT</option>
+<option value="ep15-en.html">[EP15] Hongdan Mountain, Ren&#x27;ai, Keelung: A Xiao Bai Yue Right Above Sankeng Station — Mind the Slippery Steps After Rain</option>
+<option value="ep14-en.html">[EP14] Hemei Mountain, Xindian: Little Red Cliff over Bitan and the Last Hand-Pulled Ferry</option>
+<option value="ep13-en.html">[EP13] Jinmian Mountain, Neihu: Scissors Rock Scramble</option>
+<option value="ep12-en.html">[EP12] Huoyanshan, Sanyi Miaoli: Taiwan&#x27;s Grand Canyon and the Retreating Cliffs</option>
+<option value="ep11-en.html">[EP11] Pingxi Crags: Xiaozishan&#x27;s Steel Ladder, Three Peaks and a Couple&#x27;s Promise</option>
+<option value="ep10-en.html">[EP10] Dabangan Forest Trail, Sanxia: Paid Rainforest Loops, Hot Spring Packages and Last Buses</option>
+<option value="ep9-en.html">[EP9] Zhinan Temple Thousand Steps, Taipei: Twelve Hundred Stone Steps to the Immortal&#x27;s Temple</option>
+<option value="ep8-en.html">[EP8] Matcha Mountain, Yilan: The Steep Green Ridge of the Shengmu Trail</option>
+<option value="ep7-en.html">[EP7] Xianjiyan Trail: Up from Jingmei Archway to Taipei 101 Views</option>
+<option value="ep6-en.html">[EP6] Feifeng Mountain: Qionglin&#x27;s Small Peak and a Weekends-Only Cafe</option>
+<option value="ep5-en.html">[EP5] Dakeng Trail No. 9: Taichung&#x27;s Market Mountain</option>
+<option value="ep4-en.html">[EP4] Dongyan Mountain: Cedar Cathedral, Ancient Fossils, and a Peach Smoothie Finish</option>
+<option value="ep3-en.html">[EP3] Tiger Mountain: Taipei One-Oh-One Views and a Hulin Street Feast</option>
+<option value="ep2-en.html">[EP2] Battleship Rock: Four Ways Up Beitou&#x27;s Stone Warship</option>
+<option value="ep1-en.html">[EP1] Jiantan Mountain: Planes Above, Night Market Below</option></select>
+
+<article class="card summary" id="ep15-en" data-transit="tra">
+  <div class="meta">🎙️ 2026-12-21 · ⏱️ 14 min 11 sec </div>
+  <h3>[EP15] Hongdan Mountain, Ren&#x27;ai, Keelung: A Xiao Bai Yue Right Above Sankeng Station — Mind the Slippery Steps After Rain</h3>
+  <p class="transit">🚆 TRA · Sankeng Station</p>
+  <p class="desc">Papa C and Sunny climb Mount Hongdan (208 m, Xiao Bai Yue No. 007, Triangulation Point No. 1024) above Keelung: three trailheads (Baoming Temple and Nantian Temple, minutes from TRA Sankeng Station; Liu Mingchuan Road beside Mingchuan Junior High School, buses 201/202 from Keelung Station), Foguang Cave temple, Baoming Temple (est. 1933), the Rotary Tower, the Five Bases view (Keelung City, Port, River, Mount Keelung and Keelung Islet), the Sino-French War Bamboo Fort site and the white Inari foxes Mixi and Mijia. Five Miaokou Night Market food stops with ratings checked 2026-12-20, an offline maps and GPX tip, and a Gregory brand chat. Safety: heavy rain on 2026-12-20 left the concrete steps slippery — grippy shoes, handrails, warm layer and rain gear; no closure notice found at recording time, re-check official notices before going. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep15-en.mp3" data-ep="15"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/7aLQtc5Viys3f5xVlrcVPH" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep15-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep14-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-20 · ⏱️ 12 min 44 sec </div>
+  <h3>[EP14] Hemei Mountain, Xindian: Little Red Cliff over Bitan and the Last Hand-Pulled Ferry</h3>
+  <p class="transit">🚇 Taipei MRT · Xindian Station</p>
+  <p class="desc">Papa C and Sunny hike Hemei Mountain in Xindian, New Taipei: a two-line trail network (green mountain line and blue waterside line, 3.2-4.8 km) from the trailhead beside Bitan Suspension Bridge, five to ten minutes from MRT Xindian Station (G01, Green Line, EasyCard, Google Maps keyword Hemei Mountain Trailhead), up to the 153 m summit and Triangulation Point No. 1005, the Little Red Cliff above Bitan, the remains of Happiness Bitan Paradise amusement park, and a finish on the Xindian Ferry, Taiwan&#x27;s last hand-pulled ferry (since 1881, NT$30 cash, 06:00-19:00). Five post-hike restaurants around Bitan and Xindian Old Street with ratings checked 2026-12-20, a rain-gear and waterproof-packing tip, and a LOWA brand chat. Safety update: the blue-line section from the Welcome Platform to Poetry Plaza is closed (New Taipei City Tourism Department closure list; bridge boardwalk damaged, no reopening date announced). Take the green line to the summit and back the same way, and re-check official notices before going. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-en.mp3" data-ep="14"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/show/65KOVyRqe0d13SRqi2ALqw" target="_blank" rel="noopener">🎵 Listen on Spotify (show page)</a> <span class="spotify-note">Episode link pending Spotify pickup.</span></p>
+  <p><a class="btn" href="ep14-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep13-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-19 · ⏱️ 11 min 49 sec </div>
+  <h3>[EP13] Jinmian Mountain, Neihu: Scissors Rock Scramble</h3>
+  <p class="transit">🚇 Taipei MRT · Xihu Station</p>
+  <p class="desc">Papa C and Sunny hike Jinmian Mountain in Neihu, Taipei: a 2.3 km trail (3 km full network) from the Lane 136 Huanshan Road trailhead, ten to fifteen minutes from MRT Xihu Station (BR16, Exit 1, EasyCard, Google Maps keyword Jinmian Mountain Trailhead), up a roped sandstone slab past Lunjian Pavilion to Scissors Rock at 258 m, with 360-degree views over the Keelung River, Songshan Airport and Taipei 101, a listed Qing-dynasty quarry that supplied Taipei&#x27;s city walls, six post-hike restaurants near Xihu Station and Lane 737 with ratings checked 2026-12-19, a three-points-of-contact roped-rock safety tip, and a Millet brand chat. No closure notice found on 2026-12-19; wet sandstone is slippery, so reschedule after rain. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep13-en.mp3" data-ep="13"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/2dCNwMxLgIHLljH3jdGrB3" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep13-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep12-en" data-transit="tra">
+  <div class="meta">🎙️ 2026-12-18 · ⏱️ 12 min 46 sec </div>
+  <h3>[EP12] Huoyanshan, Sanyi Miaoli: Taiwan&#x27;s Grand Canyon and the Retreating Cliffs</h3>
+  <p class="transit">🚆 TRA · Sanyi Station</p>
+  <p class="desc">Papa C and Sunny hike Huoyanshan (Fire Mountain) in Sanyi, Miaoli: Small Hundred Peaks #035, a 6.4 km loop from 223 m to the 602 m summit (marker 159), past the Small Canyon and Grand Canyon viewpoints. Safety first: the Forestry and Nature Conservation Agency reported on Dec 3, 2026 that the cliffs retreat up to 2.6 m per year, with green/yellow/red risk poles on site. Transport in detail: TRA Sanyi Station plus taxi (about 10 min), bus 839 from Tai&#x27;an Station and bus 5818 from Yuanli Station to Bogongkeng (last return bus 18:20), driving via Sanyi Interchange, free parking under the freeway bridge and Zhengsong Lot NT$50. The trail needs no permit, but the erosion gullies of the 1986 nature reserve do (apply 5-60 days ahead; fines NT$30,000-150,000). Six post-hike Hakka restaurants in Sanyi and Shengxing, all rated 3.5+ with 100+ reviews checked 2026-12-18, a knee-friendly descent tip, and Hiking Biji route 387. Host voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep12-en.mp3" data-ep="12"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/66S8CObQjfDMZS4AGGAY8T" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep12-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep11-en" data-transit="tra">
+  <div class="meta">🎙️ 2026-12-17 · ⏱️ 12 min 42 sec </div>
+  <h3>[EP11] Pingxi Crags: Xiaozishan&#x27;s Steel Ladder, Three Peaks and a Couple&#x27;s Promise</h3>
+  <p class="transit">🚆 TRA · Ruifang Station</p>
+  <p class="desc">Papa C and Sunny hike the Pingxi Crags in New Taipei with fictional guests Jason and Ting-yu, a 22-year-old university couple: Xiaozishan (360 m) with its near-vertical steel ladder and five-to-six-person summit, Cimu Peak (410 m) with steps carved into rock, and Putuoshan (450 m). The Jing&#x27;an Road trailhead is closed for renovation; enter via the Xiaozishan Trailhead Parking Lot (no official reopening date). Pingxi Line trains from Ruifang (last return from Pingxi 20:36), bus 795 from MRT Taipei Zoo Station, bus 846, driving and taxi warnings, five post-hike food picks in Pingxi, Jingtong and Shifen with ratings checked 2026-12-17, and a hornet safety tip. Host and guest voices are AI-generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30 Taiwan time; please share!</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep11-en.mp3" data-ep="11"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/6DEFT6LyzfYw787uTDmdEC" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep11-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep10-en" data-transit="">
+  <div class="meta">🎙️ 2026-12-16 · ⏱️ 15 min 29 sec </div>
+  <h3>[EP10] Dabangan Forest Trail, Sanxia: Paid Rainforest Loops, Hot Spring Packages and Last Buses</h3>
+  
+  <p class="desc">Papa C and Sunny walk the paid Dabangan forest trail in Sanxia, New Taipei: Loop One 30 minutes for families, Loop Two 60 to 90 minutes, Loop Three 90 to 120 minutes for a challenge. Tickets NT$250 full, NT$200 student and military, NT$150 concession, forest open 08:00 to 17:00. Day-trip packages from NT$550 weekdays with outdoor spa, an overnight stay at The Great Roots Forestry Spa Resort with room rates, the weekend Hot Spring Bus last return at 17:00 and bus 807 to Chajiao Dabangan Station, EasyCard and Google Maps keywords, six Sanxia Old Street food picks, plus how to choose between Dabangan, Dongyanshan and Manyueyuan and how to combine them. Prices checked 2026-12-16; confirm on the official website. Host voices are AI generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30; please share!</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep10-en.mp3" data-ep="10"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4gof5gT3L8oVTocLPamsxQ" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep10-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep9-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-15 · ⏱️ 13 min 11 sec </div>
+  <h3>[EP9] Zhinan Temple Thousand Steps, Taipei: Twelve Hundred Stone Steps to the Immortal&#x27;s Temple</h3>
+  <p class="transit">🚇 Taipei MRT · Taipei Zoo Station</p>
+  <p class="desc">Papa C and Sunny climb the Zhinan Temple Thousand Steps Trail in Wenshan, Taipei: about 1,200 steps over roughly 1 km from the Lane 33, Section 3, Zhinan Road arch, finishing point-to-point on the Maokong Gondola. Buses to National Chengchi University, last buses 530 at 22:15 and Brown 5 at 22:55, gondola hours, EasyCard and Google Maps keywords. Lingxiao Hall is restricted after the August 2026 fire; Chunyang and Daxiong Halls remain open via the Harmony Path. Founded in 1890, enshrining Lu Dongbin. Host voices are AI generated. Laughter generated with ElevenLabs. A new episode every morning at 6:30; please share!</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep09-en.mp3" data-ep="9"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4VR6XEw26bwFEtDrmrL9Bj" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep9-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep8-en" data-transit="tra">
+  <div class="meta">🎙️ 2026-12-15 · ⏱️ 12 min 59 sec </div>
+  <h3>[EP8] Matcha Mountain, Yilan: The Steep Green Ridge of the Shengmu Trail</h3>
+  <p class="transit">🚆 TRA · Jiaoxi Station</p>
+  <p class="desc">Papa C and Sunny hike Matcha Mountain (Shengmu Hiking Trail) in Jiaoxi, Yilan: 5.6 km one way from Wufengqi, 11.2 km round trip in 5 to 7 hours, the steep final 1.6 km after Tongtian Bridge, Mount Sanjiaolun minor peak No. 83; train to Jiaoxi Station plus Taiwan Tourist Shuttle Green 11A, last-bus and taxi backup plans, Brother Ba Ruishi and the 1980 apparition story, Jiaoxi food, compression tights tips. Laughter generated with ElevenLabs.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep08-en.mp3" data-ep="8"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/7wAJXqh0tv0dyxEIgHDHwj" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep8-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep7-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-14 · ⏱️ 10 min 39 sec </div>
+  <h3>[EP7] Xianjiyan Trail: Up from Jingmei Archway to Taipei 101 Views</h3>
+  <p class="transit">🚇 Taipei MRT · Jingmei Station</p>
+  <p class="desc">Papa C, Sunny and real guest Ahua hike Xianjiyan Trail in Jingmei, Taipei: about once a month, mornings with her husband, twice watching Taipei 101 New Year fireworks from the trail, Jingxing Road archway, Xianjiyan Temple, Tiaoyuan Pavilion, Tung Blossom Platform, casual walking, Jinghou Street breakfast and Jingmei food, Gaia GPS offline maps, sock tips. Laughter generated with ElevenLabs.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep07-en.mp3" data-ep="7"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4sRqaqp0jctQoJJEJkvkIp" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep7-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep6-en" data-transit="">
+  <div class="meta">🎙️ 2026-12-13 · ⏱️ 9 min 58 sec </div>
+  <h3>[EP6] Feifeng Mountain: Qionglin&#x27;s Small Peak and a Weekends-Only Cafe</h3>
+  
+  <p class="desc">Papa C, Sunny and real guest Wen hike Feifeng Mountain in Qionglin, Hsinchu: weekly local experience, up the 1800 route and down the 2800, Taipei 101 from Guanyiting, the renovated 900 meter platform, weekends-only cafe with seasonal green mango and kumquats, a hidden triangulation point by the water tower, transport with no direct bus, and post-hike food. Laughter generated with ElevenLabs.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06-en-v2.mp3" data-ep="6"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4HVE20ERQriqoBorJJuWac" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep6-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep5-en" data-transit="tra,tmrt">
+  <div class="meta">🎙️ 2026-12-12 · ⏱️ 9 min 37 sec </div>
+  <h3>[EP5] Dakeng Trail No. 9: Taichung&#x27;s Market Mountain</h3>
+  <p class="transit">🚆 TRA · Songzhu Station　🚇 Taichung MRT · Songzhu Station</p>
+  <p class="desc">Papa C, Sunny and real guest Lian hike Dakeng Trail No. 9 in Beitun, Taichung: Lian has hiked Dakeng more than twenty times, Trail 9 market and gentle family slope, wooden viewing platforms and Ningjinghai Guanyin Pavilion, light breakfast tip, Lao Yu Zai taro balls with milkfish ball soup, Zhutousan fried cakes and oyster fritters, bus transfers and Uber advice, hiking shoe tips. Laughter generated with ElevenLabs.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep05-en-v2.mp3" data-ep="5"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/0pZnf8VglPZvXjRONPiXOI" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep5-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep4-en" data-transit="">
+  <div class="meta">🎙️ 2026-12-12 · ⏱️ 13 min 46 sec </div>
+  <h3>[EP4] Dongyan Mountain: Cedar Cathedral, Ancient Fossils, and a Peach Smoothie Finish</h3>
+  
+  <p class="desc">Papa C, Sunny and guest Hui hike Dongyan Mountain in Fuxing, Taoyuan: trailheads, Japanese cedar forest, fossil and forestry history, Dongman Trail warning, post-hike food, trekking pole tips and brand chat. Laughter generated with ElevenLabs.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/ep04-en-v2.mp3" data-ep="4"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/4dQNqJBHG1VJN1GmvsmWaE" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep4-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep3-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-11 · ⏱️ 10 min 43 sec </div>
+  <h3>[EP3] Tiger Mountain: Taipei One-Oh-One Views and a Hulin Street Feast</h3>
+  <p class="transit">🚇 Taipei MRT · Houshanpi Station</p>
+  <p class="desc">Papa C and Sunny hike Tiger Mountain in Taipei&#x27;s Xinyi District: trailheads, the loop trail, Four Beasts history, Taipei 101 views, Hulin Street food, layering tips and hiking brand chat.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/TaiwanTrails-Ep03-TigerMountain-EN.mp3" data-ep="3"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/0HBp7VkBNX2ZCmFdd5vSMv" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep3-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep2-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-11 · ⏱️ 9 min 49 sec </div>
+  <h3>[EP2] Battleship Rock: Four Ways Up Beitou&#x27;s Stone Warship</h3>
+  <p class="transit">🚇 Taipei MRT · Qilian Station</p>
+  <p class="desc">Papa C and Sunny hike Battleship Rock in Beitou, Taipei: four trailheads compared, MRT and bus access, Shipai night market food, and how to choose a hiking backpack.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/TaiwanTrails-Ep02-BattleshipRock-EN.mp3" data-ep="2"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/7EXeKM1pLvD5CCKYM045X1" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep2-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<article class="card summary" id="ep1-en" data-transit="mrt">
+  <div class="meta">🎙️ 2026-12-10 · ⏱️ 9 min 15 sec </div>
+  <h3>[EP1] Jiantan Mountain: Planes Above, Night Market Below</h3>
+  <p class="transit">🚇 Taipei MRT · Jiantan Station</p>
+  <p class="desc">Papa C and Sunny hike Jiantan Mountain in Taipei: trailheads by Jiantan MRT Station, plane-spotting platforms, local history, Shilin Night Market food, and hiking basics.</p>
+  <audio controls preload="none" src="https://ccie11440.github.io/taipei-trails-podcast/audio/TaiwanTrails-Ep01-JiantanMountain-EN.mp3" data-ep="1"></audio>
+  <p class="spotify-row"><a class="btn btn-spotify" href="https://open.spotify.com/episode/0sh4XGKqoh9cx0quO81kDT" target="_blank" rel="noopener">🎵 Listen to this episode on Spotify</a></p>
+  <p><a class="btn" href="ep1-en.html">📖 Full episode page (transcript, photos, food map, trail map)</a></p>
+</article>
+<section class="subscribe"><h2>🔔 Subscribe</h2>
+<p><a class="btn btn-spotify" href="https://open.spotify.com/show/65KOVyRqe0d13SRqi2ALqw" target="_blank" rel="noopener">🎵 Listen on Spotify</a></p>
+<p>RSS feed for Apple Podcasts / Pocket Casts:</p>
+<div class="feedbox"><code id="feedurl-en">https://ccie11440.github.io/taipei-trails-podcast/feed-en.xml</code><button class="copy" id="copybtn-en">📋 Copy feed URL</button></div>
+<p class="warn">⚠️ Do not open the feed link directly (it shows a blank page). Copy it and paste it into your podcast app.</p>
+<p>Apple Podcasts: Library → ⋯ → Follow a Show by URL → paste the link.<br>
+Pocket Casts: paste the link into the search bar → Follow.</p>
+</section>
+<section class="subscribe">
+<h2>🤝 Partnership Inquiries</h2>
+<p>• Taiwan Trails with Papa C introduces one Taiwan trail every day<br>
+• Partnership categories: hiking gear, outdoor retailers, lodging &amp; dining, hiking apps<br>
+• Formats: Podcast mentions, Reel features, dedicated episodes<br>
+• Contact: please message our <a href="https://www.facebook.com/bayc7475" target="_blank" rel="noopener">Facebook Page</a><br>
+• All partnerships are clearly disclosed; we never present sponsored content as personal testing</p>
+</section>
+</section>
+</main>
+<footer><span id="footer-zh">跟著C爸走步道 · 每天早上 6:30 一集 · 主持 C爸與小晴<br>
+<span class="views">👀 累計瀏覽次數：<span id="view-count">—</span> 次</span><br>
+計數自 2026-12-12 起；瀏覽為累計次數（非不重複人數），收聽僅計官網播放（每次按下播放計 1 次，重播與暫停後續播亦計），Spotify 與 Podcast App 收聽不在此統計。<br>
+實景照片版權屬各來源，圖說附出處連結。</span><span id="footer-en" hidden>Taiwan Trails with Papa C · A new episode every morning at 6:30 · Hosted by Papa C × Sunny<br>
+<span class="views">👀 Total page views: <span id="view-count-en">—</span></span><br>
+Counting since 2026-12-12. Views are cumulative (not unique visitors); plays count only playback on this site (each press of play counts once, including replays). Spotify and podcast-app listening are not included.<br>
+Trail photos belong to their respective sources; captions link to the originals.</span></footer>
+<script>
+var filter="",q="",transitSel={};
+function apply(){
+  document.querySelectorAll(".card,.index li").forEach(function(el){
+    var okCounty=!filter||el.dataset.county===filter;
+    var okQ=!q||(el.dataset.search||"").indexOf(q)>=0;
+    var okT=true;
+    var keys=Object.keys(transitSel);
+    if(keys.length){
+      var mine=(el.dataset.transit||"").split(",");
+      okT=keys.some(function(k){return mine.indexOf(k)>=0;});
+    }
+    el.style.display=(okCounty&&okQ&&okT)?"":"none";
+  });
+}
+document.querySelectorAll(".tab[data-filter]").forEach(function(b){b.onclick=function(){
+  document.querySelectorAll(".tab[data-filter]").forEach(function(x){x.classList.remove("active")});
+  b.classList.add("active");filter=b.dataset.filter;apply();
+}});
+document.querySelectorAll(".tab[data-transit]").forEach(function(b){b.onclick=function(){
+  var k=b.dataset.transit;
+  if(transitSel[k]){delete transitSel[k];b.classList.remove("active");}
+  else{transitSel[k]=1;b.classList.add("active");}
+  apply();
+}});
+document.querySelectorAll(".ep-jump").forEach(function(sel){sel.onchange=function(){if(this.value){if(this.value.indexOf(".html")>-1){location.href=this.value;}else{var t=document.getElementById(this.value);if(t){t.scrollIntoView({behavior:"smooth"});}}}};});
+document.getElementById("search").oninput=function(){q=this.value.trim().replace(/臺/g,"台");apply();};
+document.querySelectorAll(".index a").forEach(function(a){a.onclick=function(){
+  var id=a.getAttribute("href").slice(1),card=document.getElementById(id);
+  setTimeout(function(){card.classList.add("highlight");setTimeout(function(){card.classList.remove("highlight")},1800);},60);
+}});
+document.getElementById("copybtn").onclick=function(){
+  var t=document.getElementById("feedurl").textContent,btn=this;
+  function done(){btn.textContent="✅ 已複製";setTimeout(function(){btn.textContent="📋 一鍵複製"},1800);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done);}
+  else{var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();done();}
+};
+// 計數器：Abacus（免費、免註冊、無 cookie，僅存數字）
+var ABACUS="https://abacus.jasoncameron.dev",NS="ccie11440-taipei-trails-podcast";
+function counter(action,key,el){
+  fetch(ABACUS+"/"+action+"/"+NS+"/"+key).then(function(r){return r.ok?r.json():{value:0};})
+  .then(function(d){if(el&&typeof d.value==="number")el.textContent=d.value.toLocaleString("zh-TW");})
+  .catch(function(){});
+}
+counter("hit","site-views",document.getElementById("view-count"));
+var vcObs=new MutationObserver(function(){var a=document.getElementById("view-count"),b=document.getElementById("view-count-en");if(a&&b)b.textContent=a.textContent;});
+vcObs.observe(document.getElementById("view-count"),{childList:true});
+document.querySelectorAll(".play-count").forEach(function(el){
+  var n=el.dataset.ep,isEn=n.slice(-3)==="-en",num=isEn?n.slice(0,-3):n,
+      key="ep"+(num.length<2?"0":"")+num+(isEn?"-en":"")+"-plays";
+  el.dataset.key=key;counter("get",key,el);
+});
+document.querySelectorAll("audio[data-ep]").forEach(function(a){
+  a.addEventListener("play",function(){
+    var el=document.querySelector('.play-count[data-ep="'+a.dataset.ep+'"]');
+    if(el)counter("hit",el.dataset.key,el);
+  });
+});
+document.querySelectorAll(".lang-toggle .tab").forEach(function(b){b.onclick=function(){
+  document.querySelectorAll(".lang-toggle .tab").forEach(function(x){x.classList.remove("active")});
+  b.classList.add("active");
+  var en=b.dataset.lang==="en";
+  document.getElementById("zh-section").hidden=en;
+  document.getElementById("en-section").hidden=!en;
+  document.documentElement.lang=en?"en":"zh-Hant-TW";
+  var logo=document.getElementById("hero-logo-img");
+  logo.src=en?"cover-en-v4.png":"cover.png";
+  logo.alt=en?"Taiwan Trails with Papa C logo":"跟著C爸走步道 logo";
+  document.getElementById("hero-title").textContent=en?"Taiwan Trails with Papa C":"跟著C爸走步道";
+  document.getElementById("hero-subtitle").textContent=en?"A new episode every morning at 6:30 · Hosted by Papa C × Sunny":"每天早上 6:30 一集 · 主持 C爸 × 小晴";
+  document.title=en?"Taiwan Trails with Papa C":"跟著C爸走步道 官網";
+  document.getElementById("favicon").href=en?"cover-en-v4.png":"cover.png";
+  document.getElementById("footer-zh").hidden=en;
+  document.getElementById("footer-en").hidden=!en;
+  // Spotify 隨語言切換：中文版連中文 show、英文版連英文 show（所有節目頁連結同步）
+  document.querySelectorAll(".spotify-show-link").forEach(function(a){
+    a.href=en?"https://open.spotify.com/show/65KOVyRqe0d13SRqi2ALqw":"https://open.spotify.com/show/7fqVM62vr1yeLPRdZOyVNh";
+  });
+  var np=document.getElementById("nav-podcast"),nr=document.getElementById("nav-reels"),nf=document.getElementById("nav-fb"),ni=document.getElementById("nav-invite");
+  if(np)np.textContent=en?"🎧 Podcast Episodes":"🎧 Podcast 集數";
+  if(nr)nr.textContent=en?"🎬 Hiking Knowledge Reels":"🎬 登山知識 Reel";
+  if(nf)nf.textContent=en?"📘 Facebook Page":"📘 FB 粉專";
+  if(ni)ni.textContent=en?"🤝 Invite Code Exchange":"🤝 邀請碼互助";
+}});
+var copyEn=document.getElementById("copybtn-en");
+if(copyEn)copyEn.onclick=function(){
+  var t=document.getElementById("feedurl-en").textContent,btn=this;
+  function done(){btn.textContent="✅ Copied";setTimeout(function(){btn.textContent="📋 Copy feed URL"},1800);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done);}
+  else{var ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();done();}
+};
+</script>
+</body>
+</html>

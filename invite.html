@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta http-equiv="Content-Security-Policy" content="connect-src 'none'; form-action 'none'; object-src 'none'">
+<meta name="robots" content="noindex, nofollow">
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>邀請碼「你幫我 我幫你」｜跟著C爸走步道</title>
+<meta name="description" content="Muse 邀請碼互助牆：輸入你的 Muse 名稱與邀請碼，隨機看到 5 位朋友的邀請碼，加入後 48 小時內到設定兌換，雙方各得 10 億枚 Muse 代幣。">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;background:#f7f2e7;color:#24352b;line-height:1.6}
+header{background:#1e3d2f;color:#fff;text-align:center;padding:28px 16px 20px}
+header h1{margin:0 0 8px;font-size:28px}
+header p{margin:0;opacity:.9}
+nav.site-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:14px 12px 2px}
+nav.site-nav a{background:#fff;color:#1e3d2f;border:2px solid #1e3d2f;border-radius:999px;padding:6px 16px;font-size:15px;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;gap:6px;min-height:40px}
+nav.site-nav a.active{background:#1e3d2f;color:#fff}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:#fff;border-radius:16px;padding:20px;margin:16px 0;box-shadow:0 2px 10px rgba(30,61,47,.08)}
+.card h2{margin-top:0;color:#1e3d2f}
+label{display:block;font-weight:700;margin:14px 0 6px}
+input[type=text]{width:100%;padding:12px;border:2px solid #cfd8cf;border-radius:12px;font-size:17px}
+input[type=text]:focus{outline:none;border-color:#1e3d2f}
+.avatars{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.avatars button{width:56px;height:56px;font-size:30px;border:2px solid #cfd8cf;border-radius:50%;background:#f7f2e7;cursor:pointer}
+.avatars button.sel{border-color:#1e3d2f;background:#dcead9;transform:scale(1.08)}
+.btn{background:#1e3d2f;color:#fff;border:none;border-radius:999px;padding:12px 26px;font-size:17px;font-weight:700;cursor:pointer;margin-top:18px}
+.btn:active{transform:scale(.98)}
+.btn-light{background:#fff;color:#1e3d2f;border:2px solid #1e3d2f}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.person{background:#f7f2e7;border:2px solid #e3d9c4;border-radius:16px;padding:18px;text-align:center}
+.person .ava{font-size:52px;line-height:1.1}
+.person .name{font-weight:700;font-size:18px;margin:6px 0 2px;word-break:break-all}
+.person .code{font-family:ui-monospace,Menlo,monospace;font-size:22px;font-weight:800;letter-spacing:2px;color:#1e3d2f}
+.person button{margin-top:10px;background:#1e3d2f;color:#fff;border:none;border-radius:999px;padding:8px 18px;font-weight:700;cursor:pointer}
+.note{color:#7a6a4f;font-size:14px}
+.msg{margin-top:12px;font-weight:700}
+footer{text-align:center;color:#7a6a4f;padding:24px 16px 40px;font-size:14px}
+footer a{color:#1e3d2f}
+</style>
+<link rel="stylesheet" href="assets/seasonal/christmas-2026.css">
+</head>
+<body class="xmas-theme xmas-invite">
+<header>
+<h1 id="t-title">🤝 邀請碼「你幫我 我幫你」</h1>
+<p id="t-sub">輸入你的 Muse 名稱與邀請碼，隨機看到 5 位朋友的邀請碼<br>加入 Muse 後 48 小時內到「設定」兌換，雙方各得 10 億枚 Muse 代幣</p>
+</header>
+<div style="text-align:center;padding:12px 12px 0">
+<button class="btn" id="lang-zh" style="margin:0 4px">🇹🇼 中文</button>
+<button class="btn btn-light" id="lang-en" style="margin:0 4px">🌐 English</button>
+</div>
+<nav class="site-nav">
+<a href="./" id="t-nav1">🎧 Podcast 集數</a>
+<a href="reels.html" id="t-nav2">🎬 登山知識 Reel</a>
+<a class="active" href="invite.html" id="t-nav3">🤝 邀請碼互助</a>
+<a href="https://www.facebook.com/bayc7475" target="_blank" rel="noopener" id="t-nav4">📘 FB 粉專</a>
+
+</nav>
+<main>
+<section class="card">
+<h2 id="t-join-h">✍️ 我要參加</h2>
+<label id="t-l1">1. 你的 Muse 頭像（選一個）</label>
+<div class="avatars" id="avatars"></div>
+<label for="name" id="t-l2">2. 你的 Muse 名稱</label>
+<input type="text" id="name" maxlength="30" placeholder="例如：C爸">
+<label for="code" id="t-l3">3. 你的邀請碼</label>
+<input type="text" id="code" maxlength="12" placeholder="例如：ZEY607" style="text-transform:uppercase">
+<label for="github" id="t-l4">4. 你的 Muse 相關 GitHub 網址（選填）</label>
+<input type="text" id="github" maxlength="200" placeholder="例如：https://github.com/你的帳號/專案">
+<button class="btn" id="join">加入互助牆</button>
+<div class="msg" id="msg"></div>
+<p class="note" id="t-note1">資料記錄在公開 Google 試算表「邀請碼互助牆」，隨機抽取顯示；請勿輸入密碼或個人敏感資訊，邀請碼是公開分享用的。</p>
+</section>
+<section class="card">
+<h2 id="t-rand-h">🎲 隨機 5 位朋友的邀請碼</h2>
+<div class="people" id="people"></div>
+<button class="btn btn-light" id="reshuffle">🔀 再隨機抽 5 位</button>
+<p class="note" id="t-note2">還沒加入 Muse？<a href="https://muse.ai/join" target="_blank" rel="noopener">點此加入</a>，加入後 48 小時內打開 Muse App →「設定」→「Redeem token」輸入邀請碼，按確認即可。注意是 Muse App 的設定，不是手機系統設定。</p>
+</section>
+</main>
+<footer id="t-footer">跟著C爸走步道 · 每天早上 6:30 一集 Podcast · 每日登山知識 Reel<br>
+<a href="./">🏠 回 Podcast 官網首頁</a></footer>
+<script>
+var AVATARS=["🦉","🐻","🦊","🐰","🐼","🐨","🦁","🐯","🐸","🐵","🦄","🐢","🦋","🌲","⛰️","🌞","🍄","🎒","🥾","🧭"];
+var SHEET_ID="130CwcaQtjcJ3I-GNNgtCWvpU9CbWVdsgwCwC5JcMwOk";
+var GVIZ="https://docs.google.com/spreadsheets/d/"+SHEET_ID+"/gviz/tq?tqx=out:json&sheet="+encodeURIComponent("表單回覆 1");
+var SEED=[{avatar:"🥾",name:"C爸",code:"ZEY607"}];
+var PEOPLE=SEED.slice();
+var selAvatar=AVATARS[0];
+var avaBox=document.getElementById("avatars");
+AVATARS.forEach(function(a){
+  var b=document.createElement("button");b.type="button";b.textContent=a;
+  if(a===selAvatar)b.className="sel";
+  b.onclick=function(){selAvatar=a;avaBox.querySelectorAll("button").forEach(function(x){x.classList.remove("sel")});b.classList.add("sel");};
+  avaBox.appendChild(b);
+});
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function draw(){
+  var list=PEOPLE.slice();
+  for(var i=list.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=list[i];list[i]=list[j];list[j]=t;}
+  var five=list.slice(0,5);
+  document.getElementById("people").innerHTML=five.map(function(p){
+    var gh=(p.github&&/^https:\/\//.test(p.github))?'<div style="margin-top:8px;word-break:break-all"><a href="'+esc(p.github)+'" target="_blank" rel="noopener">'+T("githubLink")+'<br>'+esc(p.github)+'</a></div>':'';
+    return '<div class="person"><div class="ava">'+esc(p.avatar)+'</div><div class="name">'+esc(p.name)+'</div><div class="code">'+esc(p.code)+'</div><button data-code="'+esc(p.code)+'">'+T("copy")+'</button>'+gh+'</div>';
+  }).join("");
+  document.querySelectorAll("#people button").forEach(function(b){
+    b.onclick=function(){navigator.clipboard.writeText(b.dataset.code);b.textContent=T("copied");};
+  });
+}
+function loadSheet(cb){
+  fetch(GVIZ).then(function(r){return r.text();}).then(function(t){
+    var json=JSON.parse(t.substring(t.indexOf("{"),t.lastIndexOf("}")+1));
+    var rows=(json.table&&json.table.rows)||[];
+    var list=[];
+    rows.forEach(function(r){
+      var c=r.c||[];
+      var avatar=c[1]&&c[1].v?String(c[1].v):"🦉";
+      var name=c[2]&&c[2].v?String(c[2].v):"";
+      var code=c[3]&&c[3].v?String(c[3].v).toUpperCase():"";
+      var github=c[4]&&c[4].v?String(c[4].v):"";
+      if(name&&/^[A-Z0-9]{4,12}$/.test(code)&&!list.some(function(p){return p.code===code;}))list.push({avatar:avatar,name:name,code:code,github:github});
+    });
+    PEOPLE=SEED.concat(list.filter(function(p){return !SEED.some(function(x){return x.code===p.code;});}));
+    draw();if(cb)cb();
+  }).catch(function(){draw();if(cb)cb();});
+}
+document.getElementById("reshuffle").onclick=function(){loadSheet();};
+document.getElementById("join").onclick=function(){
+  var name=document.getElementById("name").value.trim();
+  var code=document.getElementById("code").value.trim().toUpperCase();
+  var msg=document.getElementById("msg");
+  if(!name){msg.textContent=T("needName");return;}
+  if(!/^[A-Z0-9]{4,12}$/.test(code)){msg.textContent=T("badCode");return;}
+  if(PEOPLE.some(function(p){return p.code===code;})){msg.textContent=T("exists");draw();return;}
+  msg.textContent=T("saving");
+  var github=document.getElementById("github").value.trim();
+  var fd=new FormData();
+  fd.append("entry.340159280",selAvatar);
+  fd.append("entry.930413732",name);
+  fd.append("entry.1234799491",code);
+  if(github)fd.append("entry.728161743",github);
+  fetch("https://docs.google.com/forms/d/e/1FAIpQLSfAbAVarnwX-nrGkukQXwsBzsddSaGkVOWG6msD--98PC2VOA/formResponse",{method:"POST",mode:"no-cors",body:fd}).then(function(){
+    msg.textContent=T("done");
+    PEOPLE.push({avatar:selAvatar,name:name,code:code,github:github});
+    draw();
+    setTimeout(loadSheet,3000);
+  }).catch(function(){msg.textContent=T("fail");});
+};
+
+var LANG="zh";
+var I18N={
+zh:{title:"🤝 邀請碼「你幫我 我幫你」",sub:"輸入你的 Muse 名稱與邀請碼，隨機看到 5 位朋友的邀請碼<br>加入 Muse 後 48 小時內到「設定」兌換，雙方各得 10 億枚 Muse 代幣",nav1:"🎧 Podcast 集數",nav2:"🎬 登山知識 Reel",nav3:"🤝 邀請碼互助",nav4:"📘 FB 粉專",joinH:"✍️ 我要參加",l1:"1. 你的 Muse 頭像（選一個）",l2:"2. 你的 Muse 名稱",l3:"3. 你的邀請碼",l4:"4. 你的 Muse 相關 GitHub 網址（選填）",join:"加入互助牆",randH:"🎲 隨機 5 位朋友的邀請碼",reshuffle:"🔀 再隨機抽 5 位",copy:"📋 複製邀請碼",copied:"✅ 已複製",githubLink:"🔗 GitHub 專案",note1:"資料記錄在公開 Google 試算表「邀請碼互助牆」，隨機抽取顯示；請勿輸入密碼或個人敏感資訊，邀請碼是公開分享用的。",note2:'還沒加入 Muse？<a href="https://muse.ai/join" target="_blank" rel="noopener">點此加入</a>，加入後 48 小時內打開 Muse App →「設定」→「Redeem token」輸入邀請碼，按確認即可。注意是 Muse App 的設定，不是手機系統設定。',footer:'跟著C爸走步道 · 每天早上 6:30 一集 Podcast · 每日登山知識 Reel<br><a href="./">🏠 回 Podcast 官網首頁</a>',needName:"請輸入你的 Muse 名稱",badCode:"邀請碼格式不正確（英文字母或數字，4-12 碼）",exists:"這個邀請碼已經在互助牆上了 ✅",saving:"記錄中…",done:"加入成功！你的邀請碼已記錄到互助牆 🎉",fail:"記錄失敗，請稍後再試。"},
+en:{title:"🤝 Invite Code Exchange — You Help Me, I Help You",sub:"Enter your Muse name and invite code, and see 5 random friends' invite codes.<br>Redeem in Settings within 48 hours of joining Muse — you both get 1 billion Muse tokens.",nav1:"🎧 Podcast Episodes",nav2:"🎬 Hiking Knowledge Reels",nav3:"🤝 Invite Code Exchange",nav4:"📘 Facebook Page",joinH:"✍️ Join the Exchange",l1:"1. Your Muse avatar (pick one)",l2:"2. Your Muse name",l3:"3. Your invite code",l4:"4. Your Muse-related GitHub URL (optional)",join:"Join the Wall",randH:"🎲 5 Random Friends' Invite Codes",reshuffle:"🔀 Draw 5 More",copy:"📋 Copy Invite Code",copied:"✅ Copied",githubLink:"🔗 GitHub Project",note1:"Entries are stored in the public Google Sheet \u201cInvite Code Exchange\u201d and shown at random. Never enter passwords or sensitive personal info — invite codes are meant to be shared publicly.",note2:'New to Muse? <a href="https://muse.ai/join" target="_blank" rel="noopener">Join here</a>, then within 48 hours open the Muse app \u2192 Settings \u2192 Redeem token, enter an invite code and confirm. Note: it is the Muse app\u2019s Settings, not your phone\u2019s system Settings.',footer:'Taiwan Trails with Papa C · A new episode every morning at 6:30 · Daily hiking knowledge Reels<br><a href="./">🏠 Back to Podcast Home</a>',needName:"Please enter your Muse name",badCode:"Invalid invite code format (letters or numbers, 4-12 characters)",exists:"This invite code is already on the wall ✅",saving:"Saving…",done:"You are on the wall! Your invite code has been recorded 🎉",fail:"Could not save. Please try again later."}
+};
+function T(k){return I18N[LANG][k];}
+function setLang(l){
+  LANG=l;var d=I18N[l];
+  document.documentElement.lang=(l==="en"?"en":"zh-Hant");
+  document.title=(l==="en"?"Invite Code Exchange | Taiwan Trails with Papa C":"邀請碼「你幫我 我幫你」｜跟著C爸走步道");
+  document.getElementById("t-title").textContent=d.title;
+  document.getElementById("t-sub").innerHTML=d.sub;
+  document.getElementById("t-nav1").textContent=d.nav1;
+  document.getElementById("t-nav2").textContent=d.nav2;
+  document.getElementById("t-nav3").textContent=d.nav3;
+  document.getElementById("t-nav4").textContent=d.nav4;
+  document.getElementById("t-join-h").textContent=d.joinH;
+  document.getElementById("t-l1").textContent=d.l1;
+  document.getElementById("t-l2").textContent=d.l2;
+  document.getElementById("t-l3").textContent=d.l3;
+  document.getElementById("t-l4").textContent=d.l4;
+  document.getElementById("join").textContent=d.join;
+  document.getElementById("t-rand-h").textContent=d.randH;
+  document.getElementById("reshuffle").textContent=d.reshuffle;
+  document.getElementById("t-note1").textContent=d.note1;
+  document.getElementById("t-note2").innerHTML=d.note2;
+  document.getElementById("t-footer").innerHTML=d.footer;
+  document.getElementById("lang-zh").className="btn"+(l==="zh"?"":" btn-light");
+  document.getElementById("lang-en").className="btn"+(l==="en"?"":" btn-light");
+  draw();
+}
+document.getElementById("lang-zh").onclick=function(){setLang("zh");};
+document.getElementById("lang-en").onclick=function(){setLang("en");};
+loadSheet();
+</script>
+</body>
+</html>
