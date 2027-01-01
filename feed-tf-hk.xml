@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>跟著C爸走步道</title>
+    <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
+    <language>zh-HK</language>
+    <copyright>© 2026 跟著C爸走步道</copyright>
+    <description>每天早上 6:30 一集，一次走一條台灣步道，涵蓋台灣各地步道：交通、登山口、周邊美食、風景名勝、歷史沿革、難易度與階梯、距離走法與高度變化。主持 C爸與小晴。官網（集數、逐字稿、實景照片、下山美食地圖5-6家評分評論數與Google Map連結）：https://ccie11440.github.io/taipei-trails-podcast/ 本節目主持聲音為 AI 生成。笑聲由ElevenLabs生成。</description>
+    <atom:link href="https://ccie11440.github.io/taipei-trails-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <podcast:guid>14a4c8f0-d63f-4e5d-b0e4-c78c7f575614</podcast:guid>
+    <podcast:locked owner="fatfathacker@gmail.com">no</podcast:locked>
+    <podcast:medium>podcast</podcast:medium>
+    <podcast:person group="cast" role="host">C爸</podcast:person>
+    <podcast:person group="cast" role="co-host">小晴</podcast:person>
+    <podcast:location>Taiwan</podcast:location>
+    <itunes:author>C爸與小晴</itunes:author>
+    <itunes:owner>
+      <itunes:name>C爸</itunes:name>
+      <itunes:email>fatfathacker@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:email>fatfathacker@gmail.com</itunes:email>
+    <itunes:image href="https://ccie11440.github.io/taipei-trails-podcast/cover-v3.png"/>
+    <image>
+      <url>https://ccie11440.github.io/taipei-trails-podcast/cover-v3.png</url>
+      <title>跟著C爸走步道</title>
+      <link>https://ccie11440.github.io/taipei-trails-podcast/</link>
+    </image>
+    <itunes:category text="Leisure">
+      <itunes:category text="Hobbies"/>
+    </itunes:category>
+    <itunes:category text="Sports">
+      <itunes:category text="Wilderness"/>
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>[EP17] 台北內湖白鷺鷥山：捷運大湖公園站旁的親山小徑，老少咸宜</title>
+      <description>&lt;p&gt;捷運文湖線大湖公園站出站，沿大湖公園東南側走到成功路五段35巷，老公祠登山口就在老公祠與福佑宮旁；公車可搭到「黃石公廟」站，開車可停大湖公園地下停車場。白鷺鷥山海拔143公尺、步道約1.85公里，是大湖公園旁的親山小徑。&lt;/p&gt;&lt;p&gt;本集走有「五十彎步道」外號的北側石階，沿途谷地蕨類豐富，登上山頂平台俯瞰大湖公園與錦帶橋（月亮橋）；也講十四份陂與老公祠的由來、瑞典 Fjällräven 品牌閒聊和下山美食九家。&lt;/p&gt;&lt;p&gt;安全提醒：步道多是石階和石板路，雨天和雨後容易濕滑，請穿抓地力好的鞋、放慢腳步，也要留意日落時間，不要天黑了還在山裡繞。&lt;/p&gt;</description>
+      <pubDate>Thu, 31 Dec 2026 05:00:00 +0800</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep17-v6.mp3" length="11821485" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-67f6fd06-1520-431e-acf8-9441590f2dd5</guid>
+      <itunes:duration>00:12:19</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep17.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP16] 台北內湖鯉魚山＋圓覺寺步道：捷運可達的內湖雙步道連走</title>
+      <description>&lt;p&gt;跟著C爸走步道第十六集：台北內湖鯉魚山與圓覺寺步道環狀連走，大湖公園站出發、大溝溪、圓覺瀑布、五百多級石階與小人國泥塑。&lt;/p&gt;&lt;p&gt;笑聲由 ElevenLabs 生成 / Laughter generated with ElevenLabs&lt;/p&gt;</description>
+      <pubDate>Mon, 21 Dec 2026 21:06:55 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep16-v2-intro.mp3" length="10394557" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-cb046e13-54a5-454d-a6bd-e5dd3ecf6935</guid>
+      <itunes:duration>00:10:50</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep16.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP15] 基隆仁愛紅淡山：台鐵三坑站直達的小百岳，雨後階梯濕滑先顧安全</title>
+      <description>&lt;p&gt;台鐵三坑站下車，步行數分鐘就到登山口。基隆仁愛區的紅淡山海拔208公尺、小百岳編號007，是仁愛區最高峰，別稱「基隆的陽明山」。&lt;/p&gt;&lt;p&gt;本集走寶明寺、南天宮、劉銘傳路三個登山口，經過寶明寺與岩洞佛寺佛光洞，看清法戰爭竹堡遺址與日治時期廣植紅淡比的故事，登頂與扶輪塔一次看基隆市、基隆港、基隆河、基隆山、基隆嶼的「五基」展望；下山吃廟口一帶的天一香肉羹順、全家福元宵等老店。&lt;/p&gt;&lt;p&gt;雨後水泥階梯濕滑，穿防滑鞋、扶好扶手慢慢走。&lt;/p&gt;</description>
+      <pubDate>Sun, 20 Dec 2026 21:03:21 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep15-intro.mp3" length="18738477" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-72a5ba15-a0e8-4b37-ab03-3333ff9a42ca</guid>
+      <itunes:duration>00:13:01</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep15.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP14] 新北新店和美山：過碧潭吊橋登小赤壁，百年人力擺渡收尾</title>
+      <description>&lt;p&gt;捷運新店站出站，過碧潭吊橋就進和美山步道。這座海拔153公尺的小山別名碧潭山，山頂有三等三角點，展望碧潭與新店溪彎，山腰的赤壁人稱「小赤壁」，是日治時期八景十二勝之一。&lt;/p&gt;&lt;p&gt;本集走讀綠線親山與藍線親水兩條步道、近200種蝴蝶與螢火蟲生態、幸福碧潭樂園舊址，還有1881年至今、全台僅存的新店渡人力擺渡；下山再吃碧潭周邊的鵝肉與千層蛋糕。&lt;/p&gt;&lt;p&gt;出發前請先查步道現況與現場告示，雨後石階濕滑、防滑鞋慢慢走。安全更新：藍線迎賓平台至詩歌廣場段封閉中（新北市觀光旅遊局封閉清單，橋面木棧道損壞、未公告開放日），請走綠線登頂原路來回，出發前再查官方公告。&lt;/p&gt;</description>
+      <pubDate>Sat, 19 Dec 2026 22:06:24 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep14-intro.mp3" length="17567469" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-fe1ba614-f86d-4c6b-9932-fc39fedba683</guid>
+      <itunes:duration>00:12:12</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep14.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP13] 台北內湖金面山：拉繩攀岩登剪刀石，360度展望台北盆地</title>
+      <description>&lt;p&gt;C爸與小晴走台北內湖金面山親山步道：捷運西湖站步行可達，環山路一段136巷登山口右上大岩壁拉繩攀爬、論劍亭、剪刀石258公尺三百六十度展望，清代採石場市定古蹟，下山西湖站與737巷六家美食（2026-12-19查證評分），拉繩攀岩段三點不動一點動小常識，Millet品牌閒聊。&lt;/p&gt;&lt;p&gt;節目聲音由AI生成，笑聲由ElevenLabs生成。&lt;/p&gt;&lt;p&gt;每天早上6:30一集，歡迎分享！&lt;/p&gt;</description>
+      <pubDate>Fri, 18 Dec 2026 22:06:33 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep13-v2-intro.mp3" length="10275261" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-e1ef0734-78fd-4276-9e6a-a9c55de735e6</guid>
+      <itunes:duration>00:11:22</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep13.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP12] 苗栗三義火炎山：台版大峽谷與崖壁退縮警示</title>
+      <description>&lt;p&gt;跟著C爸走步道第十二集：苗栗三義火炎山（小百岳#035）O型環狀6.4公里、三角點602公尺。&lt;/p&gt;&lt;p&gt;林保署2026-12-03公布崖壁每年退縮最高2.6公尺、現場綠黃紅風險標桿；交通（台鐵三義站轉計程車、5818/839公車末班）、自然保留區申請界線、三義與勝興下山美食6家、健行筆記路線頁387。&lt;/p&gt;&lt;p&gt;笑聲由 ElevenLabs 生成 / Laughter generated with ElevenLabs&lt;/p&gt;</description>
+      <pubDate>Thu, 17 Dec 2026 22:09:58 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep12-intro.mp3" length="17577837" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-9882b7e2-26ff-474e-811d-73e981f6f607</guid>
+      <itunes:duration>00:12:12</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep12.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP11] 平溪孝子山三峰：鋼梯上的小黃山與情侶的約定</title>
+      <description>&lt;p&gt;跟著C爸走步道第十一集：新北平溪孝子山、慈母峰、普陀山三峰連走。&lt;/p&gt;&lt;p&gt;靜安路二段登山口封閉改道、鋼梯登頂、平溪線與795公車末班車、平溪老街美食5家、虎頭蜂避蜂小常識。&lt;/p&gt;&lt;p&gt;本集特別來賓子翔與庭妤為虛構角色，聲音由AI生成。笑聲由 ElevenLabs 生成。&lt;/p&gt;</description>
+      <pubDate>Wed, 16 Dec 2026 22:11:29 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep11-intro.mp3" length="16538157" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-db08b363-dfd1-4efc-a102-34bcb07866c4</guid>
+      <itunes:duration>00:11:29</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep11.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP10] 三峽大板根步道：付費雨林三環、溫泉套票與末班車全攻略</title>
+      <description>&lt;p&gt;C爸與小晴走新北三峽大板根付費森林步道：一環30分鐘親子、二環60到90分鐘、三環90到120分鐘挑戰，門票全票250元、學生軍警200元、優待150元，森林08:00到17:00。&lt;/p&gt;&lt;p&gt;一日遊套票逍遙遊平日550元假日650元含露天SPA，椰林遊與精緻遊價格、住大板根森林溫泉酒店兩天一夜行程與房價、溫泉公車假日末班車與807插角大板根站班次、三峽老街美食六家，附帶比較東眼山與滿月圓怎麼選怎麼串。&lt;/p&gt;&lt;p&gt;價格時刻2026-12-16查證，以官網為準。節目聲音由AI生成，笑聲由ElevenLabs生成。&lt;/p&gt;&lt;p&gt;每天早上6:30一集，歡迎分享！&lt;/p&gt;</description>
+      <pubDate>Tue, 15 Dec 2026 22:46:08 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep10-intro.mp3" length="20742381" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-f29a5fb5-b2ba-4ff4-96e6-e5572ea11d49</guid>
+      <itunes:duration>00:14:24</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep10.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP9] 台北文山指南宮千階：竹柏參道一千兩百階上仙公廟</title>
+      <description>&lt;p&gt;C爸與小晴走台北文山指南宮千階親山步道（竹柏參道）：約一千兩百階、約一公里、爬升約兩百公尺，指南路三段33巷牌樓起登，A進B出搭貓空纜車下山。&lt;/p&gt;&lt;p&gt;交通講清政大公車、530與棕5末班車、貓纜營運與保養停駛；現況提醒凌霄寶殿2026年8月火災管制中，純陽寶殿與大雄寶殿仍可參拜、循和諧之道改道。&lt;/p&gt;&lt;p&gt;1890年創建、主祀孚佑帝君呂洞賓、三教合流五大殿，健行筆記路線頁連結與政大木柵美食六家（評分評論數達門檻）在官網。&lt;/p&gt;&lt;p&gt;官網 https://ccie11440.github.io/taipei-trails-podcast/ 節目聲音由AI生成，笑聲由ElevenLabs生成。&lt;/p&gt;&lt;p&gt;每天早上6:30一集，歡迎分享！&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 22:47:28 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep09-intro.mp3" length="16936749" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-551a5de6-a684-4013-92b3-f3d828882103</guid>
+      <itunes:duration>00:11:46</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep9.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP8] 宜蘭抹茶山聖母登山步道：通天橋後一點六公里的綠色山稜</title>
+      <description>&lt;p&gt;C爸與小晴爬宜蘭礁溪抹茶山（聖母登山步道）：五峰旗停車場單程5.6公里、來回約11.2公里5到7小時，通天橋後1.6公里陡上，三角崙山小百岳第83號；台鐵礁溪站轉台灣好行綠11A、末班車與計程車備案，巴瑞士修士與1980年聖母顯靈傳說，礁溪美食柯氏蔥油餅、白水豆花、拾松、櫻桃谷、奕順軒，壓力褲小常識。&lt;/p&gt;&lt;p&gt;節目聲音由AI生成，笑聲由ElevenLabs生成。 官網 https://ccie11440.github.io/taipei-trails-podcast/&lt;/p&gt;</description>
+      <pubDate>Mon, 14 Dec 2026 13:23:51 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep08-intro.mp3" length="17160237" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-50a9659d-449f-41ea-9fdc-80af52889b5a</guid>
+      <itunes:duration>00:11:55</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep8.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP7] 仙跡岩步道：景美牌樓上山，眺遠亭看101</title>
+      <description>&lt;p&gt;C爸、小晴與真人特別來賓阿華走台北文山景美仙跡岩：每月約一次的在地經驗、早上跟老公約一個半小時、兩次上山看101跨年煙火、景興路牌樓、仙跡岩廟、眺遠亭、油桐花平台、隨性走法、下山景後街無名早餐與景美美食、Gaia GPS離線地圖、襪子小常識。&lt;/p&gt;&lt;p&gt;跟著C爸走步道，每天早上6:30一集，歡迎分享！官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Dec 2026 22:44:29 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep07-intro.mp3" length="14668461" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-ab80e453-fede-42e2-8ef3-24f56dd4592b</guid>
+      <itunes:duration>00:10:11</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep7.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP6] 飛鳳山步道：芎林小百岳與假日限定咖啡</title>
+      <description>&lt;p&gt;C爸、小晴與真人特別來賓小雯走新竹芎林飛鳳山：每週爬的在地經驗、1800上2800下、觀日亭看台北101、900公尺新修繕觀景平台、假日限定咖啡與季節芒果青金棗、水塔旁隱藏版三角點、無公車直達交通、下山美食與官網美食地圖。&lt;/p&gt;&lt;p&gt;跟著C爸走步道，每天早上6:30一集，歡迎分享！官網 https://ccie11440.github.io/taipei-trails-podcast/ 笑聲由ElevenLabs生成。&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Dec 2026 09:04:17 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep06-intro.mp3" length="13646061" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-059f6e7c-0501-44b1-ae5a-8be95c8244d6</guid>
+      <itunes:duration>00:09:28</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep6.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP5] 大坑九號步道：邊爬邊逛的台中市集山</title>
+      <description>&lt;p&gt;C爸、小晴與真人特別來賓小蓮走台中北屯大坑九號：小蓮爬過二十多次，最喜歡九號市集可逛可買、坡度平緩全家人一起走，沿途木造觀景台與寧靜海觀音亭，早餐不要吃太飽，下山老芋仔芋圓配大坑口店口虱目魚丸伯、豬頭三炸粿蚵嗲，交通與Uber評估，登山鞋小常識。&lt;/p&gt;&lt;p&gt;笑聲由ElevenLabs生成。&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Dec 2026 13:27:58 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep05-intro.mp3" length="13853997" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-9c8ad8a7-c063-428a-a00d-836d1992c357</guid>
+      <itunes:duration>00:09:37</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep5.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP4] 東眼山步道：柳杉林裡的小百岳</title>
+      <description>&lt;p&gt;C爸、小晴與特別來賓阿慧走桃園復興東眼山：多個登山口怎麼選、柳杉林與化石歷史、東滿步道提醒、下山角板山與大溪美食，登山小常識講登山杖怎麼使用。&lt;/p&gt;&lt;p&gt;笑聲由 ElevenLabs 生成。&lt;/p&gt;</description>
+      <pubDate>Sun, 13 Dec 2026 10:50:29 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep04-intro.mp3" length="18833517" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-f1490a8c-0d33-47b9-817a-e7b93a54992d</guid>
+      <itunes:duration>00:13:05</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep4.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP3] 虎山親山步道：一零一一路陪你上山</title>
+      <description>&lt;p&gt;C爸與小晴走信義虎山：慈惠堂與奉天宮多個登山口怎麼選、虎山環之徑甲進乙出、四獸山歷史與虎山溪生態，下山到永春市場虎林街吃炸雞、麻油腰花與豆花，附登山笑話、品牌閒聊與洋蔥式穿衣小常識。&lt;/p&gt;</description>
+      <pubDate>Fri, 11 Dec 2026 13:32:54 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep03-intro.mp3" length="14161581" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-a0cce9ab-19b1-4742-b6c7-31e97705f33a</guid>
+      <itunes:duration>00:09:50</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep3.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP2] 軍艦岩親山步道：北投山頂的白色艦艇</title>
+      <description>&lt;p&gt;C爸與小晴帶你走北投軍艦岩親山步道：多個登山口怎麼選、甲進乙出走法、山頂三百六十度景觀、烏尖連峰歷史，下山再吃石牌商城夜市鍋貼與燒麻糬，還有登山笑話和選購背包小常識。&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 23:26:28 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep02-intro.mp3" length="14688621" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-1fac07a0-002b-4a4e-a733-1544050427d2</guid>
+      <itunes:duration>00:10:11</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep2.html" type="text/html"/>
+    </item>
+    <item>
+      <title>[EP1] 劍潭山親山步道：捷運站旁的小百岳</title>
+      <description>&lt;p&gt;C爸與小晴走士林劍潭山：多個登山口怎麼選、老地方觀機平台、劍潭傳說與歷史，下山再吃士林夜市，附登山笑話與半日郊山裝備飲水小常識。&lt;/p&gt;</description>
+      <pubDate>Thu, 10 Dec 2026 14:57:02 +0000</pubDate>
+      <enclosure url="https://ccie11440.github.io/taipei-trails-podcast/audio/ep01-intro.mp3" length="13915629" type="audio/mpeg"/>
+      <guid isPermaLink="false">ep-415cb7f3-6cda-494e-88a0-8964da2012e7</guid>
+      <itunes:duration>00:09:39</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://ccie11440.github.io/taipei-trails-podcast/ep1.html" type="text/html"/>
+    </item>
+  </channel>
+</rss>
